@@ -60,7 +60,7 @@ footer{font-size:13px}
  .card-body.p-4{padding:1rem!important}
  .updates .media{display:block}
  .intro .card-body.p-5{padding:1.2rem!important}
- .contact{display:grid;grid-template-columns:1fr 1.4fr;gap:10px}
+ .contact{display:grid;grid-template-columns:1fr 1.65fr 1.22fr;gap:6px}
  .contact .btn{padding:.45rem .2rem}
  .profile-small{height:50px;width:50px}
  .navbar-toggler{font-size:.9rem;padding:.5rem}
@@ -69,4 +69,7 @@ footer{font-size:13px}
 @media(min-width:992px){
  #industry .row{display:grid;grid-template-columns:45.5% 54.5%}
  #industry .row>.col-lg-6{max-width:none}
+}
+@media(max-width:379.98px){
+ .contact{grid-template-columns:1fr}
 }
