@@ -17,13 +17,14 @@ function menu(open){
 }
 byId('toggle').onclick=()=>menu(!byId('navigation').classList.contains('show'));
 document.addEventListener('keydown',event=>{if(event.key==='Escape')menu(false)});
+const homeTitle=document.title;
 function route(){
  menu(false);
  const hash=location.hash||'#home';
  const all=hash==='#publications';
  byId('overview').hidden=all;
  byId('publications').hidden=!all;
- document.title=all?'Publications | Hantao Yu':'Hantao Yu | AI Research';
+ document.title=all?'Publications | Hantao Yu':homeTitle;
  document.querySelectorAll('.nav-link').forEach(link=>{
   if(link.hash===hash)link.setAttribute('aria-current','page');
   else link.removeAttribute('aria-current');

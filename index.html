@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Hantao Yu | AI Research</title>
+<title>Hantao Yu | Selected Research</title>
 <script>
 if (location.protocol === 'http:' && location.hostname === 'www.hantaoyu.org') {
   const secureURL = new URL(location.href);
@@ -25,7 +25,7 @@ if (location.protocol === 'http:' && location.hostname === 'www.hantaoyu.org') {
    <div class="navbar-nav ml-auto">
     <a class="nav-link" href="#home">Home</a>
     <a class="nav-link" href="#industry">Experience</a>
-    <a class="nav-link" href="#research">AI Research</a>
+    <a class="nav-link" href="#research">Selected Research</a>
     <a class="nav-link" href="#publications">Publications</a>
     <a class="nav-link" href="https://drive.google.com/file/d/1O5cJiisgsAN7BCg7zGIC-0_Hzu2x7ZjS/view?usp=sharing">CV</a>
    </div>
@@ -47,7 +47,7 @@ if (location.protocol === 'http:' && location.hostname === 'www.hantaoyu.org') {
    <div class="text-profile-position">PhD Candidate in Computer Science<br><a href="https://cail.columbia.edu/">Columbia Core AI Lab</a></div>
    <div class="text-profile-bio mt-3">
     <p class="mb-2">I work on <strong>post-training</strong> language models and <strong>AI agents</strong> for various downstream tasks: <strong>multi-agent systems</strong>, <strong>formalization and verification</strong>, and <strong>AI for discovery</strong>.</p>
-    <p class="mb-1">Most recently the questions that I am most interested in are:</p>
+    <p class="mb-1">Currently, I am particularly interested in the following questions:</p>
     <ul class="pl-4 mb-3">
      <li>How to build multi-agent systems that have good performance and low latency?</li>
      <li>How to use post-training data efficiently, especially when the data is limited and noisy?</li>
@@ -57,7 +57,7 @@ if (location.protocol === 'http:' && location.hostname === 'www.hantaoyu.org') {
   </div></div>
   <hr>
   <div class="contact">
-   <button type="button" class="btn btn-outline-primary btn-sm" id="email"><svg class="section-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M1 5.5Q1 3 4 3H20Q23 3 23 5.5L12 13ZM1 8L12 15.6 23 8V19Q23 21 21 21H3Q1 21 1 19Z"/></svg>Email</button>
+   <button type="button" class="btn btn-link" id="email"><svg class="section-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M1 5.5Q1 3 4 3H20Q23 3 23 5.5L12 13ZM1 8L12 15.6 23 8V19Q23 21 21 21H3Q1 21 1 19Z"/></svg>Email</button>
    <a href="https://scholar.google.com/citations?user=FJN0g-YAAAAJ&amp;hl=en"><svg class="section-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M0 9L12 0 24 9 19 13.5A8 8 0 0 0 5 13.5Z M18 17A6 6 0 1 0 6 17A6 6 0 1 0 18 17"/></svg>Google Scholar</a>
    <a href="https://drive.google.com/file/d/1O5cJiisgsAN7BCg7zGIC-0_Hzu2x7ZjS/view?usp=sharing"><svg class="section-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 1h10l6 6v16H4z M13 3v5h5ZM7 12v2h10v-2ZM7 16v2h8v-2Z"/></svg>CV</a>
    <a href="https://x.com/HantaoYu_Theory"><svg class="section-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22.5 5.8a8 8 0 0 1-2.5.7 4.4 4.4 0 0 0 1.9-2.4 8 8 0 0 1-2.8 1.1A4.4 4.4 0 0 0 11.5 9 12.5 12.5 0 0 1 2.4 4.4a4.4 4.4 0 0 0 1.4 5.9 4 4 0 0 1-2-.6 4.4 4.4 0 0 0 3.5 4.4 4 4 0 0 1-2 .1 4.4 4.4 0 0 0 4.2 3.1 9 9 0 0 1-6.5 1.8 12.5 12.5 0 0 0 19.2-10.6 9 9 0 0 0 2.3-2.7"/></svg>Twitter/X</a>
@@ -78,8 +78,8 @@ if (location.protocol === 'http:' && location.hostname === 'www.hantaoyu.org') {
   <div class="col-lg-7 mt-4 mt-lg-0">
    <div class="mx-2 my-1">
     <h2 class="h6 mb-3">Industry Experience</h2>
-    <div class="job"><img src="google.svg" alt="Google"><div>Student Researcher · Platforms &amp; Devices<div class="small">Multi-agent coordination and on-device AI</div></div></div>
-    <div class="job"><img src="amazon.svg" alt="Amazon"><div>Applied Scientist Intern · Automated Reasoning<div class="small">On-policy context distillation for autoformalization</div></div></div>
+    <div class="job"><img src="google.svg" alt="Google"><div>Student Researcher · Platforms &amp; Devices<div class="small">Multi-agent systems and on-device models</div></div></div>
+    <div class="job"><img src="amazon.svg" alt="Amazon"><div>Applied Scientist Intern · Automated Reasoning<div class="small">Post-training for autoformalization and verification</div></div></div>
     <div class="job"><img src="google.svg" alt="Google"><div>Student Researcher · Algorithms &amp; Optimization<div class="small">Cross-tokenizer distillation</div></div></div>
    </div>
   </div>
@@ -91,15 +91,15 @@ if (location.protocol === 'http:' && location.hostname === 'www.hantaoyu.org') {
   <div class="media py-1">
    <div class="mr-3 text-muted my-1">2026</div>
    <div class="media-body">
-    <div class="d-flex"><div>Our paper on <a href="https://arxiv.org/abs/2609.32201">instruction privileges in context distillation</a> is on arXiv.</div><time class="text-muted" datetime="2026-09">Sep</time></div>
-    <div class="d-flex"><div>We released our <a href="https://github.com/hregahego/LEAN-formalization-loop">Lean formalization pipeline</a> for checking mathematical proofs.</div><time class="text-muted" datetime="2026-07-09">Jul 09</time></div>
+    <div class="d-flex"><div>I joined Google’s Platforms &amp; Devices team as a Student Researcher.</div><time class="text-muted" datetime="2026-11-09">Nov 09</time></div>
+    <div class="d-flex"><div>We solved Erdős problems 477 and 1038, along with 4 COLT open problems using GPT 5.5 and Opus 4.8.</div><time class="text-muted" datetime="2026-06">Jun</time></div>
     <div class="d-flex"><div>I joined Amazon’s Automated Reasoning group as an Applied Scientist Intern.</div><time class="text-muted" datetime="2026-06">Jun</time></div>
    </div>
   </div>
  </div>
 </section>
 <section class="my-3 bg-white shadow-sm rounded-xl" id="research">
- <h2 class="h6 p-3 mb-0 border-bottom"><svg class="section-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 15.5 8 23 9 17.6 14.4 19 22 12 18.4 5 22 6.4 14.4 1 9 8.5 8Z"/></svg> Selected AI Research <a href="#publications" class="font-weight-normal ml-1">(all publications »)</a></h2>
+ <h2 class="h6 p-3 mb-0 border-bottom"><svg class="section-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 15.5 8 23 9 17.6 14.4 19 22 12 18.4 5 22 6.4 14.4 1 9 8.5 8Z"/></svg> Selected Research <a href="#publications" class="font-weight-normal ml-1">(all publications »)</a></h2>
  <article class="row no-gutters border-bottom project">
   <figure class="col-md-3 col-xl-2 p-md-3"><img src="distill.svg" alt="The teacher model receives an instruction during distillation."></figure>
   <div class="col-md-9 col-xl-10 p-3 pl-md-0">
