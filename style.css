@@ -8,17 +8,19 @@ a{color:#076bc5}
 .nav-link[aria-current=page]{color:#15191e!important}
 h1 small{font-size:60%;vertical-align:3px}
 .portrait{height:200px}
-.contact{display:flex;align-items:center;gap:10px 23px;flex-wrap:wrap}
-.contact a{white-space:nowrap}
-.contact svg,.section-icon{height:1em;width:1em;vertical-align:-.14em;fill:currentColor;margin-right:.21rem}
-.email-text{font-size:15px}
-.job{display:grid;grid-template-columns:72px auto;gap:12px;align-items:center}
-.job img{width:68px}
+.contact{display:flex;gap:12px;flex-wrap:wrap}
+.contact .btn{display:inline-flex;align-items:center;justify-content:center;gap:.35rem;white-space:nowrap;color:#076bc5;border:1px solid #076bc5;padding:.3rem .8rem;font-size:15px}
+.contact .btn:hover,.contact .btn:focus-visible,.contact .btn:active{background:#076bc5;color:white;border-color:#076bc5}
+.section-icon{height:1em;width:1em;vertical-align:-.14em;fill:currentColor;margin-right:.21rem}
+.contact svg{margin-right:0}
+.job,.school{display:grid;grid-template-columns:72px minmax(0,1fr);gap:12px;align-items:center}
+.job img,.school img{width:68px;justify-self:center}
+.school .crown{width:40px}
 .job+.job{margin-top:10px}
 .job .small,.school .small{font-size:.86rem;color:#47525d}
 .school+.school{margin-top:16px}
 .school em{white-space:nowrap;font-size:.85rem;color:#586471}
-.school span{display:flex;justify-content:space-between;gap:8px}
+.school span{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:1px 8px}
 .project figure{display:flex;align-items:center;justify-content:center;min-height:132px;margin:0}
 .project img{width:100%;height:114px;object-fit:contain}
 .project p{font-size:14px;line-height:1.48;margin:0}
@@ -43,13 +45,13 @@ footer{font-size:13px}
  .intro .card-body.p-5{padding:1.5rem!important}
  .profile-small{height:56px;width:56px;object-fit:cover}
  h1.h1{font-size:1.9rem}
- .contact{gap:9px 16px;font-size:14px}
- .email-text{font-size:14px}
- .job{grid-template-columns:64px auto}
- .job img{width:58px}
+ .contact{gap:8px}
+ .contact .btn{font-size:14px;padding:.35rem .55rem}
+ .job,.school{grid-template-columns:60px minmax(0,1fr);gap:10px}
+ .job img,.school img{width:58px}
+ .school .crown{width:34px}
  .project img{height:88px}
  .project figure{min-height:0;margin:16px 0 0}
- .school span{flex-wrap:wrap;gap:1px 12px}
  .navbar-brand{font-size:1.05rem}
  .navbar-nav{font-size:14px}
 }
@@ -58,11 +60,13 @@ footer{font-size:13px}
  .card-body.p-4{padding:1rem!important}
  .updates .media{display:block}
  .intro .card-body.p-5{padding:1.2rem!important}
- .contact{gap:10px 12px}
+ .contact{display:grid;grid-template-columns:1fr 1.4fr;gap:10px}
+ .contact .btn{padding:.45rem .2rem}
  .profile-small{height:50px;width:50px}
  .navbar-toggler{font-size:.9rem;padding:.5rem}
  body{padding-top:68px}
 }
-
-#email{border:0;color:#076bc5;padding:0;font:inherit}
-#email:hover,#email:focus{color:#0056b3;text-decoration:underline}
+@media(min-width:992px){
+ #industry .row{display:grid;grid-template-columns:45.5% 54.5%}
+ #industry .row>.col-lg-6{max-width:none}
+}
