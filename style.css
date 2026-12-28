@@ -16,11 +16,12 @@ h1 small{font-size:60%;vertical-align:3px}
 .job,.school{display:grid;grid-template-columns:72px minmax(0,1fr);gap:12px;align-items:center}
 .job img,.school img{width:68px;justify-self:center}
 .school .crown{width:40px}
-.job+.job{margin-top:10px}
+.job+.job{margin-top:14px}
+.job .team{font-size:.9rem}
 .job .small,.school .small{font-size:.86rem;color:#47525d}
 .school+.school{margin-top:16px}
-.school em{white-space:nowrap;font-size:.85rem;color:#586471}
-.school span{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:1px 8px}
+.school em,.job em{white-space:nowrap;font-size:.85rem;color:#586471}
+.school span,.job span{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:1px 8px}
 .project figure{display:flex;align-items:center;justify-content:center;min-height:132px;margin:0}
 .project img{width:100%;height:114px;object-fit:contain}
 .project p{font-size:14px;line-height:1.48;margin:0}
