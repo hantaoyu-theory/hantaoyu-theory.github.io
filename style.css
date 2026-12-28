@@ -1,75 +1,94 @@
 @font-face{font-family:Lato;src:url(regular.woff2);font-display:swap}
 @font-face{font-family:Lato;src:url(bold.woff2);font-weight:700;font-display:swap}
 @font-face{font-family:Lato;src:url(italic.woff2);font-style:italic;font-display:swap}
-html{scroll-padding-top:76px}
+html{font-size:clamp(110%,calc(87.5% + .42vw),137.5%);scroll-padding-top:4.5rem}
+.container-lg,.navbar>.container-lg{max-width:1740px;padding-inline:clamp(10px,8vw - 64px,min(4vw,70px))}
+.intro .card-body.p-5{padding:clamp(1.6rem,3.2vw,2.6rem)!important}
+h2.h6{font-size:1.1rem}
+#research h2 a{display:inline-block;font-size:.94rem}
+.project h3,.text-profile-bio p,.text-profile-bio li{text-wrap:pretty}
+.school .small a{white-space:nowrap}
+
 body{padding-bottom:18px}
 a{color:#076bc5}
-.navbar{background:rgba(255,255,255,.93)!important}
+.navbar{padding-inline:0;background:rgba(255,255,255,.93)!important}
 .nav-link[aria-current=page]{color:#15191e!important}
-h1 small{font-size:60%;vertical-align:3px}
-.portrait{height:200px}
+h1 small{white-space:nowrap;font-size:60%;vertical-align:3px}
+.portrait{height:clamp(200px,17vw,285px)}
 .contact{display:flex;gap:12px;flex-wrap:wrap}
-.contact .btn{display:inline-flex;align-items:center;justify-content:center;gap:.35rem;white-space:nowrap;color:#076bc5;border:1px solid #076bc5;padding:.3rem .8rem;font-size:15px}
+.contact .btn{display:inline-flex;align-items:center;justify-content:center;gap:.35rem;white-space:nowrap;color:#076bc5;border:1px solid #076bc5;padding:.3rem .8rem;font-size:.95rem}
 .contact .btn:hover,.contact .btn:focus-visible,.contact .btn:active{background:#076bc5;color:white;border-color:#076bc5}
 .section-icon{height:1em;width:1em;vertical-align:-.14em;fill:currentColor;margin-right:.21rem}
 .contact svg{margin-right:0}
-.job,.school{display:grid;grid-template-columns:72px minmax(0,1fr);gap:12px;align-items:center}
-.job img,.school img{width:68px;justify-self:center}
-.school .crown{width:40px}
+.job,.school{display:grid;grid-template-columns:4.1rem minmax(0,1fr);gap:12px;align-items:center}
+.job img,.school img{width:3.9rem;justify-self:center}
+.school .crown{width:2.25rem}
 .job+.job{margin-top:14px}
 .job .team{font-size:.9rem}
-.job .small,.school .small{font-size:.86rem;color:#47525d}
+.job .small,.school .small{font-size:.9rem;color:#47525d}
 .school+.school{margin-top:16px}
-.school em,.job em{white-space:nowrap;font-size:.85rem;color:#586471}
+.school em,.job em{white-space:nowrap;font-size:.875rem;color:#586471}
 .school span,.job span{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:1px 8px}
 .project figure{display:flex;align-items:center;justify-content:center;min-height:132px;margin:0}
-.project img{width:100%;height:114px;object-fit:contain}
-.project p{font-size:14px;line-height:1.48;margin:0}
+.project img{width:100%;height:clamp(125px,10vw,168px);object-fit:contain}
+.project p{font-size:.93rem;line-height:1.48;margin:0}
 .project .description{color:#525f6b;margin:3px 0}
 .project a+a{margin-left:10px}
-.updates{font-size:14px}
+.updates{font-size:.93rem}
 .updates time{font-style:italic;white-space:nowrap;margin-left:12px}
 .updates .d-flex{justify-content:space-between;margin:6px 0}
-footer{font-size:13px}
+footer{font-size:.85rem}
 #publications .year{margin-top:24px}
 .year h2{font-size:1.2rem;margin-bottom:14px}
 .year ol{list-style:none;padding:0}
-.year li{margin:14px 0;border-top:1px solid #e5e9ed;padding-top:14px;font-size:15px}
-.year .abbr abbr{display:block;background:#edf5fc;color:#075a9d;padding:6px}
-.year .title{font-weight:bold;font-size:16px}
+.year li{margin:14px 0;border-top:1px solid #e5e9ed;padding-top:14px;font-size:.95rem}
+.year .abbr abbr{display:block;font-size:.83rem;background:#edf5fc;color:#075a9d;padding:6px}
+.year .title{font-weight:bold;font-size:1.04rem}
 .author em{font-weight:bold;font-style:normal}
 .periodical{color:#5d6670}
 .links{display:flex;align-items:center;gap:12px;margin:8px 0}
 .links button{padding:2px 8px;border:1px solid #b7cde1;border-radius:5px;color:#076bc5;background:white}
 .summary{margin:.6rem 0}
 @media(max-width:767.98px){
- .intro .card-body.p-5{padding:1.5rem!important}
+ .intro .card-body.p-5{padding:1.2rem!important}
  .profile-small{height:56px;width:56px;object-fit:cover}
  h1.h1{font-size:1.9rem}
  .contact{gap:8px}
- .contact .btn{font-size:14px;padding:.35rem .55rem}
+ .contact .btn{font-size:.93rem;padding:.35rem .55rem}
  .job,.school{grid-template-columns:60px minmax(0,1fr);gap:10px}
  .job img,.school img{width:58px}
  .school .crown{width:34px}
- .project img{height:88px}
+ .project img{height:108px}
  .project figure{min-height:0;margin:16px 0 0}
  .navbar-brand{font-size:1.05rem}
- .navbar-nav{font-size:14px}
+ .navbar-nav{font-size:.93rem}
 }
 @media(max-width:575.98px){
  .year .abbr abbr{max-width:100px;margin-bottom:5px}
- .card-body.p-4{padding:1rem!important}
+ .card-body.p-4,#publications.p-4{padding:.85rem!important}
+ #industry .mx-2{margin-inline:0!important}
+ #research h2 a{margin-left:0!important}
+ #research h2{display:flex;align-items:center;flex-wrap:wrap;gap:.25rem}
+ #research h2 svg{margin:0}
+ #research .project h3{font-size:1.22rem}
  .updates .media{display:block}
- .intro .card-body.p-5{padding:1.2rem!important}
+ .intro .card-body.p-5{padding:1rem!important}
  .contact{display:grid;grid-template-columns:1fr 1.65fr 1.22fr;gap:6px}
- .contact .btn{padding:.45rem .2rem}
+ .contact .btn{font-size:.89rem;padding:.45rem .15rem;gap:.25rem}
  .profile-small{height:50px;width:50px}
  .navbar-toggler{font-size:.9rem;padding:.5rem}
- body{padding-top:68px}
+ body{padding-top:4.1rem}
 }
 @media(min-width:992px){
  #industry .row{display:grid;grid-template-columns:45.5% 54.5%}
  #industry .row>.col-lg-6{max-width:none}
+}
+@media(min-width:576px) and (max-width:680px){
+ .navbar-expand-sm .navbar-nav .nav-link{padding-inline:.32rem}
+ .navbar-brand{margin-right:.4rem}
+}
+@media(min-width:576px) and (max-width:767.98px){
+ .year .abbr abbr{padding:5px 1px}
 }
 @media(max-width:379.98px){
  .contact{grid-template-columns:1fr}
