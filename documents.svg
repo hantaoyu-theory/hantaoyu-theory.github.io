@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 130" font-family="Arial,sans-serif" font-size="12" fill="#173b63" text-anchor="middle">
+ <defs>
+  <g id="page" stroke-width="1.5" stroke-linejoin="round">
+   <path d="M0 0H23L33 10V44H0Z"/><path fill="none" d="M23 0V10H33M6 16H27M6 34H21"/>
+  </g>
+  <g id="match" fill="#dceeff" stroke="#3470b1"><use href="#page"/><path stroke="#3470b1" stroke-width="3" d="M6 22H20M6 28H27"/></g>
+ </defs>
+ <text x="80" y="15">Document similarity</text>
+ <use href="#match" x="9" y="25"/>
+ <g stroke="#8d9eb0" fill="#f3f6fa"><use href="#page" x="63.5" y="25"/><path d="M70 47h21M70 53h11" stroke-width="2"/></g>
+ <use href="#match" x="118" y="25"/>
+ <path d="M25 71V83Q25 90 32 90H128Q135 90 135 83V71" fill="none" stroke="#288e7c" stroke-width="1.8"/>
+ <circle cx="80" cy="90" r="9" fill="#d1f3e8" stroke="#288e7c"/>
+ <path d="M75 90l3 3 6-7" fill="none" stroke="#147761" stroke-width="2"/>
+ <text x="80" y="119">Closest pair</text>
+</svg>

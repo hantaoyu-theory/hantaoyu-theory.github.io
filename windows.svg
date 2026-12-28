@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 130" font-family="Arial,sans-serif" font-size="12" fill="#173b63" text-anchor="middle">
+ <defs>
+  <g id="tokens"><rect width="8" height="14" rx="2"/><rect x="11" width="8" height="14" rx="2"/><rect x="22" width="8" height="14" rx="2"/><rect x="33" width="8" height="14" rx="2"/></g>
+ </defs>
+ <text x="80" y="15">Long context</text>
+ <rect x="3" y="23" width="154" height="30" rx="6" stroke="#3470b1" fill="#e2f0ff"/>
+ <g fill="#4384cd"><use href="#tokens" x="15" y="31"/><use href="#tokens" x="59" y="31"/><use href="#tokens" x="103" y="31"/></g>
+ <path d="M80 54V65H26V78M80 65V78M80 65H134V78" stroke="#477499" stroke-width="1.6" fill="none"/>
+ <path d="M22 74l4 6 4-6M76 74l4 6 4-6M130 74l4 6 4-6" fill="#477499"/>
+ <g stroke="#288e7c" fill="#d1f3e8"><rect x="1" y="81" width="50" height="26" rx="5"/><rect x="55" y="81" width="50" height="26" rx="5"/><rect x="109" y="81" width="50" height="26" rx="5"/></g>
+ <g fill="#269984"><use href="#tokens" x="6" y="87"/><use href="#tokens" x="60" y="87"/><use href="#tokens" x="114" y="87"/></g>
+ <text x="80" y="124">Short contexts</text>
+</svg>
